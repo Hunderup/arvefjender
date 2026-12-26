@@ -1,6 +1,7 @@
 {
- "name": "Warlords – The New Age",
- "short_name": "Warlords",
+ "name": "Arvefjender",
+ "short_name": "Arvefjender",
+ "description": "Et turbaseret strategispil om otte slægtninge og ét testamente, der aldrig blev skrevet",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
@@ -9,17 +10,7 @@
  "theme_color": "#0e1620",
  "lang": "da",
  "icons": [
-  {
-   "src": "icon-192.png",
-   "sizes": "192x192",
-   "type": "image/png",
-   "purpose": "any maskable"
-  },
-  {
-   "src": "icon-512.png",
-   "sizes": "512x512",
-   "type": "image/png",
-   "purpose": "any maskable"
-  }
+  { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+  { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
  ]
 }
